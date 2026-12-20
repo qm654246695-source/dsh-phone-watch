@@ -1,0 +1,5 @@
+# dsh-phone-watch —— bundle patch
+# ⚠️ name: 必须和安装后的包名完全一致，否则「装上了但对不上」
+- insert:
+    - id: dsh-phone-watch
+      name: dsh-phone-watch
