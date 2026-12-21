@@ -1,6 +1,6 @@
 {
   "name": "dsh-phone-watch",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "盯着一台连着电脑的安卓手机：微信/QQ 上有新消息时叫醒 DSH 会话。判断走 adb（不花 token），命中才 prompt。",
   "keywords": ["dsh", "dsh-plugin", "android", "adb", "wechat", "qq", "notify"],
   "type": "module",
